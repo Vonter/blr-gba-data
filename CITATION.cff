@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+authors:
+- family-names: "Matthew"
+  given-names: "Vivek"
+  orcid: https://orcid.org/0009-0003-2627-7788
+title: "GBA Ward Data"
+version: 2025.10.05
+url: "https://github.com/Vonter/blr-gba-data"
+date-released: 2025-10-05
+preferred-citation:
+  url: "https://github.com/Vonter/blr-gba-data"
+  type: data
+  authors:
+  - family-names: "Matthew"
+    given-names: "Vivek"
+    orcid: "https://orcid.org/0009-0003-2627-7788"
+  title: "GBA Ward Data"
